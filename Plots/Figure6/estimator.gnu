@@ -40,7 +40,7 @@ set object 3 rect fc rgb "honeydew" fillstyle solid 1.0
 
 plot \
 'Fig-2Data.csv' u ($0-0.2):($2/17.09) w boxes ls 1 fs pattern 1 title "System-Level", \
-	''      u ($0):($3/16.99):xticlabels(1) w boxes ls 2 fs pattern 4 title "Application-Level",\
+	''      u ($0):($3/16.99):xticlabels(1) w boxes ls 2 fs pattern 4 title "Application-Level"
       
 
 
